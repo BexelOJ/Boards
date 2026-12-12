@@ -1,0 +1,8 @@
+usb0 is UNO_1 (our power board with killer switch)
+
+usb1 is UNO_2 (UNO board near to keyboard)
+
+usb2 is nano
+
+
+
